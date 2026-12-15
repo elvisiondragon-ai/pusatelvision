@@ -248,9 +248,35 @@
         }
 
         .service-icon {
-            font-size: 3.5rem;
+            width: 100px;
+            height: 100px;
             margin-bottom: 25px;
-            display: block;
+            display: grid;
+            place-items: center;
+            border: 1px solid rgba(99, 213, 255, .22);
+            border-radius: 24px;
+            background: radial-gradient(ellipse at 50% 40%, rgba(40, 119, 220, .23), rgba(3, 12, 30, .65) 75%);
+            box-shadow: inset 0 0 20px rgba(64, 156, 255, .09), 0 8px 24px rgba(0, 0, 0, .25);
+            transition: box-shadow .35s, border-color .35s;
+        }
+        .service-icon svg {
+            width: 82px;
+            height: 82px;
+            filter: drop-shadow(0 0 5px rgba(70, 174, 255, .55));
+            animation: expertise-float 4s ease-in-out infinite;
+        }
+        .service-card:nth-child(2n) .service-icon svg { animation-delay: -1.3s; }
+        .service-card:nth-child(3n) .service-icon svg { animation-delay: -2.6s; }
+        .service-card:hover .service-icon {
+            border-color: rgba(99, 213, 255, .75);
+            box-shadow: inset 0 0 24px rgba(64, 156, 255, .2), 0 0 28px rgba(60, 150, 255, .3);
+        }
+        @keyframes expertise-float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-3px); }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .service-icon svg { animation: none; }
         }
 
         .service-card h3 {
@@ -488,37 +514,37 @@
         <h2 class="section-title" data-en="Our Expertise" data-id="Keahlian Kami">Our Expertise</h2>
         <div class="services-grid">
             <div class="service-card">
-                <span class="service-icon">💡</span>
+                <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="edge0" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e3f8ff"/><stop offset=".48" stop-color="#63d5ff"/><stop offset="1" stop-color="#426cff"/></linearGradient><linearGradient id="fill0" x2="1" y2="1"><stop stop-color="#a9eaff" stop-opacity=".65"/><stop offset="1" stop-color="#245cff" stop-opacity=".12"/></linearGradient></defs><circle cx="48" cy="48" r="45" stroke="#397dca" stroke-opacity=".35" stroke-dasharray="2 7"/><g stroke="url(#edge0)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M40 63v-8C22 45 29 20 48 20s26 25 8 35v8Z"/><path d="M40 70h16m-13 7h10M48 5v7M15 20l7 7m52 0 7-7M8 43h10m60 0h10"/><path d="m43 53 9-15h-9l8-12"/></g></svg></span>
                 <h3 data-en="Idea Discovery" data-id="Penemuan Ide">Idea Discovery</h3>
                 <p data-en="We don't guess what works—we decode what the market subconsciously craves. Using bio-energetic calibration and deep pattern recognition, we identify ideas with built-in demand." data-id="Kami tidak menebak apa yang berhasil—kami menguraikan apa yang secara bawah sadar diinginkan pasar. Menggunakan kalibrasi bio-energetik dan pengenalan pola mendalam, kami mengidentifikasi ide dengan permintaan bawaan.">We don't guess what works—we decode what the market subconsciously craves. Using bio-energetic calibration and deep pattern recognition, we identify ideas with built-in demand.</p>
             </div>
 
             <div class="service-card">
-                <span class="service-icon">🔄</span>
+                <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="edge1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e3f8ff"/><stop offset=".48" stop-color="#63d5ff"/><stop offset="1" stop-color="#426cff"/></linearGradient><linearGradient id="fill1" x2="1" y2="1"><stop stop-color="#a9eaff" stop-opacity=".65"/><stop offset="1" stop-color="#245cff" stop-opacity=".12"/></linearGradient></defs><circle cx="48" cy="48" r="45" stroke="#397dca" stroke-opacity=".35" stroke-dasharray="2 7"/><g stroke="url(#edge1)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="48" cy="48" rx="36" ry="17" transform="rotate(-35 48 48)"/><ellipse cx="48" cy="48" rx="36" ry="17" transform="rotate(35 48 48)"/><circle cx="48" cy="48" r="10"/><circle cx="77" cy="27" r="4" fill="#b9efff"/><circle cx="19" cy="27" r="4" fill="#b9efff"/></g></svg></span>
                 <h3 data-en="Iteration & Refinement" data-id="Iterasi & Penyempurnaan">Iteration & Refinement</h3>
                 <p data-en="Success is never accidental. We iterate with precision, testing and refining until your product aligns perfectly with market desires—eliminating friction and maximizing resonance." data-id="Kesuksesan tidak pernah terjadi secara kebetulan. Kami melakukan iterasi dengan presisi, menguji dan menyempurnakan hingga produk Anda selaras sempurna dengan keinginan pasar—menghilangkan gesekan dan memaksimalkan resonansi.">Success is never accidental. We iterate with precision, testing and refining until your product aligns perfectly with market desires—eliminating friction and maximizing resonance.</p>
             </div>
 
             <div class="service-card">
-                <span class="service-icon">🎯</span>
+                <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="edge2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e3f8ff"/><stop offset=".48" stop-color="#63d5ff"/><stop offset="1" stop-color="#426cff"/></linearGradient><linearGradient id="fill2" x2="1" y2="1"><stop stop-color="#a9eaff" stop-opacity=".65"/><stop offset="1" stop-color="#245cff" stop-opacity=".12"/></linearGradient></defs><circle cx="48" cy="48" r="45" stroke="#397dca" stroke-opacity=".35" stroke-dasharray="2 7"/><g stroke="url(#edge2)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="48" cy="48" r="32"/><circle cx="48" cy="48" r="21" stroke-dasharray="5 5"/><circle cx="48" cy="48" r="9"/><path d="M48 7v17m0 48v17M7 48h17m48 0h17M20 20l12 12m44-12L64 32m12 44L64 64M20 76l12-12"/></g></svg></span>
                 <h3 data-en="Magnetic Marketing" data-id="Pemasaran Magnetik">Magnetic Marketing</h3>
                 <p data-en="We don't 'push' products. We craft marketing that pulls—advertising that speaks directly to the subconscious mind, packaged exactly as the market wants to receive it." data-id="Kami tidak 'mendorong' produk. Kami menyusun pemasaran yang menarik—iklan yang berbicara langsung ke pikiran bawah sadar, dikemas persis seperti yang diinginkan pasar untuk menerimanya.">We don't "push" products. We craft marketing that pulls—advertising that speaks directly to the subconscious mind, packaged exactly as the market wants to receive it.</p>
             </div>
 
             <div class="service-card">
-                <span class="service-icon">🧠</span>
+                <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="edge3" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e3f8ff"/><stop offset=".48" stop-color="#63d5ff"/><stop offset="1" stop-color="#426cff"/></linearGradient><linearGradient id="fill3" x2="1" y2="1"><stop stop-color="#a9eaff" stop-opacity=".65"/><stop offset="1" stop-color="#245cff" stop-opacity=".12"/></linearGradient></defs><circle cx="48" cy="48" r="45" stroke="#397dca" stroke-opacity=".35" stroke-dasharray="2 7"/><g stroke="url(#edge3)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M48 23C38 9 22 18 23 31 8 35 10 53 20 58 14 72 29 83 40 75l8 8 8-8c11 8 26-3 20-17 10-5 12-23-3-27 1-13-15-22-25-8Z M48 23v60M23 31l12 9-5 14 10 9M73 31l-12 9 5 14-10 9M20 58l10-4m46 4-10-4"/><g fill="#b9efff"><circle cx="35" cy="40" r="3"/><circle cx="61" cy="40" r="3"/><circle cx="40" cy="63" r="3"/><circle cx="56" cy="63" r="3"/></g></g></svg></span>
                 <h3 data-en="Subconscious Method" data-id="Metode Bawah Sadar">Subconscious Method</h3>
                 <p data-en="Our proprietary approach goes beyond surface-level analytics. We tap into the deep currents of human psychology to understand what truly drives decisions and desires." data-id="Pendekatan eksklusif kami melampaui analitik tingkat permukaan. Kami menggali arus dalam psikologi manusia untuk memahami apa yang benar-benar mendorong keputusan dan keinginan.">Our proprietary approach goes beyond surface-level analytics. We tap into the deep currents of human psychology to understand what truly drives decisions and desires.</p>
             </div>
 
             <div class="service-card">
-                <span class="service-icon">📊</span>
+                <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="edge4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e3f8ff"/><stop offset=".48" stop-color="#63d5ff"/><stop offset="1" stop-color="#426cff"/></linearGradient><linearGradient id="fill4" x2="1" y2="1"><stop stop-color="#a9eaff" stop-opacity=".65"/><stop offset="1" stop-color="#245cff" stop-opacity=".12"/></linearGradient></defs><circle cx="48" cy="48" r="45" stroke="#397dca" stroke-opacity=".35" stroke-dasharray="2 7"/><g stroke="url(#edge4)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="48" cy="48" r="34"/><ellipse cx="48" cy="48" rx="17" ry="34"/><path d="M14 48h68M21 29h54M21 67h54" opacity=".55"/><path d="m17 70 20-23 13 9 26-31m-14 0h14v14" stroke-width="4"/><circle cx="37" cy="47" r="3" fill="#b9efff"/></g></svg></span>
                 <h3 data-en="Market Intelligence" data-id="Intelijen Pasar">Market Intelligence</h3>
                 <p data-en="We decode market signals that others miss—identifying patterns, gaps, and opportunities that position products for inevitable success before they even launch." data-id="Kami menguraikan sinyal pasar yang terlewatkan orang lain—mengidentifikasi pola, celah, dan peluang yang memposisikan produk untuk kesuksesan yang tak terhindarkan sebelum mereka bahkan diluncurkan.">We decode market signals that others miss—identifying patterns, gaps, and opportunities that position products for inevitable success before they even launch.</p>
             </div>
 
             <div class="service-card">
-                <span class="service-icon">⚡</span>
+                <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="edge5" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e3f8ff"/><stop offset=".48" stop-color="#63d5ff"/><stop offset="1" stop-color="#426cff"/></linearGradient><linearGradient id="fill5" x2="1" y2="1"><stop stop-color="#a9eaff" stop-opacity=".65"/><stop offset="1" stop-color="#245cff" stop-opacity=".12"/></linearGradient></defs><circle cx="48" cy="48" r="45" stroke="#397dca" stroke-opacity=".35" stroke-dasharray="2 7"/><g stroke="url(#edge5)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M53 9 23 53h23l-5 34 32-48H50Z" fill="url(#fill5)" stroke-width="3"/><path d="M15 22h15M8 32h15m43 33h15m-21 10h20" opacity=".65"/></g></svg></span>
                 <h3 data-en="Execution Excellence" data-id="Keunggulan Eksekusi">Execution Excellence</h3>
                 <p data-en="From concept to market domination, we orchestrate every phase with precision. Strategy without execution is hallucination—we deliver both." data-id="Dari konsep hingga dominasi pasar, kami mengatur setiap fase dengan presisi. Strategi tanpa eksekusi adalah halusinasi—kami memberikan keduanya.">From concept to market domination, we orchestrate every phase with precision. Strategy without execution is hallucination—we deliver both.</p>
             </div>
