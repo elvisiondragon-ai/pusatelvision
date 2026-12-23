@@ -208,6 +208,292 @@
             font-style: italic;
         }
 
+        /* Global Metrics & Partner Logo Marquee */
+        .global-proof {
+            padding: 80px 20px 60px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .proof-eyebrow {
+            text-align: center;
+            font-size: 0.85rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: #63d5ff;
+            margin-bottom: 14px;
+            font-weight: 600;
+        }
+
+        .proof-subtitle {
+            text-align: center;
+            color: #9ca3af;
+            font-size: 1.08rem;
+            max-width: 760px;
+            margin: -36px auto 50px;
+            line-height: 1.7;
+        }
+
+        .impact-kpi-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+            margin-bottom: 64px;
+        }
+
+        .impact-kpi-card {
+            background: linear-gradient(160deg, rgba(255, 255, 255, 0.06), rgba(3, 18, 45, 0.55));
+            border: 1px solid rgba(99, 213, 255, 0.22);
+            border-radius: 20px;
+            padding: 30px 24px;
+            text-align: center;
+            backdrop-filter: blur(12px);
+            transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+        }
+
+        .impact-kpi-card:hover {
+            transform: translateY(-6px);
+            border-color: rgba(212, 175, 55, 0.65);
+            box-shadow: 0 18px 48px rgba(30, 64, 175, 0.32);
+        }
+
+        .impact-kpi-num {
+            font-size: 2.75rem;
+            font-weight: 800;
+            letter-spacing: -0.03em;
+            background: linear-gradient(135deg, #ffffff 10%, #63d5ff 60%, #d4af37 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 8px;
+        }
+
+        .impact-kpi-label {
+            font-size: 0.98rem;
+            font-weight: 600;
+            color: #e5e7eb;
+            margin-bottom: 6px;
+        }
+
+        .impact-kpi-sub {
+            font-size: 0.85rem;
+            color: #9ca3af;
+            line-height: 1.5;
+        }
+
+        /* Infinite Logo Marquee */
+        .logo-marquee-shell {
+            position: relative;
+            overflow: hidden;
+            padding: 28px 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            background: rgba(255, 255, 255, 0.02);
+            border-radius: 20px;
+            mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+            -webkit-mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+        }
+
+        .logo-marquee-track {
+            display: flex;
+            gap: 28px;
+            width: max-content;
+            animation: marqueeScroll 38s linear infinite;
+        }
+
+        .logo-marquee-shell:hover .logo-marquee-track {
+            animation-play-state: paused;
+        }
+
+        @keyframes marqueeScroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        .partner-logo-pill {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 14px 24px;
+            border-radius: 14px;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            transition: all 0.3s ease;
+            min-width: 225px;
+        }
+
+        .partner-logo-pill:hover {
+            background: rgba(59, 130, 246, 0.12);
+            border-color: rgba(99, 213, 255, 0.55);
+            transform: translateY(-2px);
+        }
+
+        .partner-logo-pill svg {
+            width: 34px;
+            height: 34px;
+            flex-shrink: 0;
+        }
+
+        .partner-logo-meta {
+            display: flex;
+            flex-direction: column;
+            text-align: left;
+        }
+
+        .partner-logo-name {
+            font-size: 0.98rem;
+            font-weight: 700;
+            letter-spacing: 1.6px;
+            color: #f3f4f6;
+        }
+
+        .partner-logo-region {
+            font-size: 0.72rem;
+            letter-spacing: 0.8px;
+            color: #93c5fd;
+            text-transform: uppercase;
+            margin-top: 2px;
+        }
+
+        /* Global Portfolio Profit Impact Cards */
+        .portfolio-section {
+            padding: 90px 20px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+            gap: 28px;
+        }
+
+        .portfolio-card {
+            background: linear-gradient(165deg, rgba(255, 255, 255, 0.055), rgba(4, 15, 36, 0.72));
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            border-radius: 22px;
+            padding: 32px;
+            backdrop-filter: blur(12px);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+        }
+
+        .portfolio-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(99, 213, 255, 0.55);
+            box-shadow: 0 22px 60px rgba(15, 52, 130, 0.38);
+        }
+
+        .portfolio-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+            margin-bottom: 20px;
+        }
+
+        .portfolio-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .portfolio-emblem {
+            width: 46px;
+            height: 46px;
+            border-radius: 12px;
+            background: radial-gradient(circle at 30% 30%, rgba(99, 213, 255, 0.25), rgba(10, 20, 48, 0.85));
+            border: 1px solid rgba(99, 213, 255, 0.35);
+            display: grid;
+            place-items: center;
+        }
+
+        .portfolio-emblem svg {
+            width: 26px;
+            height: 26px;
+        }
+
+        .portfolio-brand h3 {
+            font-size: 1.2rem;
+            color: #ffffff;
+            letter-spacing: 0.4px;
+            margin-bottom: 3px;
+        }
+
+        .portfolio-sector {
+            font-size: 0.8rem;
+            color: #9ca3af;
+        }
+
+        .region-tag {
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            padding: 6px 11px;
+            border-radius: 999px;
+            background: rgba(212, 175, 55, 0.14);
+            color: #f3d27a;
+            border: 1px solid rgba(212, 175, 55, 0.38);
+            white-space: nowrap;
+        }
+
+        .portfolio-metric-bar {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 16px 18px;
+            border-radius: 14px;
+            background: rgba(16, 185, 129, 0.09);
+            border: 1px solid rgba(52, 211, 153, 0.28);
+            margin-bottom: 18px;
+        }
+
+        .portfolio-metric-val {
+            font-size: 1.75rem;
+            font-weight: 800;
+            color: #4ade80;
+            letter-spacing: -0.02em;
+        }
+
+        .portfolio-metric-desc {
+            font-size: 0.82rem;
+            color: #a7f3d0;
+            text-align: right;
+        }
+
+        .portfolio-desc {
+            font-size: 0.96rem;
+            line-height: 1.7;
+            color: #cbd5e1;
+            margin-bottom: 18px;
+        }
+
+        .portfolio-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .portfolio-tags span {
+            font-size: 0.74rem;
+            padding: 5px 10px;
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: #93c5fd;
+        }
+
+        .nda-note {
+            text-align: center;
+            margin-top: 34px;
+            font-size: 0.84rem;
+            color: #7c8aa5;
+            font-style: italic;
+        }
+
         /* Services Section */
         .services {
             padding: 100px 20px;
@@ -480,6 +766,20 @@
             .cta-section h2 {
                 font-size: 2.5rem;
             }
+
+            .impact-kpi-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .portfolio-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .impact-kpi-grid {
+                grid-template-columns: 1fr;
+            }
         }
     </style>
 </head>
@@ -496,7 +796,7 @@
     </nav>
 
     <section class="hero">
-        <img src="/logo.png" alt="eL Vision Group" class="hero-logo">
+        <img src="logo.png" alt="eL Vision Group" class="hero-logo">
         
         <h1>eL Vision Group</h1>
         <p class="tagline" data-en="Behind Every Success" data-id="Di Balik Setiap Kesuksesan">Behind Every Success</p>
@@ -507,6 +807,125 @@
             <span class="mission-highlight" data-en="Through our deep subconscious methodology, we grasp what the market truly wants and package advertising exactly as the market desires." data-id="Melalui metodologi alam bawah sadar yang mendalam, kami memahami apa yang benar-benar diinginkan pasar dan mengemas iklan persis seperti yang diinginkan pasar.">
                 Through our deep subconscious methodology, we grasp what the market truly wants and package advertising exactly as the market desires.
             </span>
+        </div>
+    </section>
+
+    <section class="global-proof" id="global-impact">
+        <p class="proof-eyebrow" data-en="GLOBAL FOOTPRINT &amp; ECOSYSTEM" data-id="JEJAK GLOBAL &amp; EKOSISTEM">GLOBAL FOOTPRINT &amp; ECOSYSTEM</p>
+        <h2 class="section-title" data-en="Brands &amp; Ventures Powered Behind the Scenes" data-id="Merek &amp; Bisnis yang Kami Dukung dari Balik Layar">Brands &amp; Ventures Powered Behind the Scenes</h2>
+        <p class="proof-subtitle" data-en="Across owned ecosystem brands and confidential global partner engagements, we engineer AI revenue systems, subconscious conversion funnels, and server-side growth infrastructure." data-id="Di seluruh merek ekosistem internal maupun mitra global di bawah NDA, kami merancang sistem pendapatan AI, funnel konversi bawah sadar, dan infrastruktur pertumbuhan server-side.">
+            Across owned ecosystem brands and confidential global partner engagements, we engineer AI revenue systems, subconscious conversion funnels, and server-side growth infrastructure.
+        </p>
+
+        <div class="impact-kpi-grid">
+            <div class="impact-kpi-card">
+                <div class="impact-kpi-num">36+</div>
+                <div class="impact-kpi-label" data-en="Brands &amp; Ventures Architected" data-id="Brand &amp; Sistem Dibangun">Brands &amp; Ventures Architected</div>
+                <div class="impact-kpi-sub" data-en="Internal brands, SaaS engines &amp; private client infrastructures" data-id="Brand internal, mesin SaaS &amp; infrastruktur klien privat">Internal brands, SaaS engines &amp; private client infrastructures</div>
+            </div>
+            <div class="impact-kpi-card">
+                <div class="impact-kpi-num">6 Regions</div>
+                <div class="impact-kpi-label" data-en="Global Market Reach" data-id="Jangkauan Pasar Global">Global Market Reach</div>
+                <div class="impact-kpi-sub">Singapore · Malaysia · US · UAE · Netherlands · Indonesia</div>
+            </div>
+            <div class="impact-kpi-card">
+                <div class="impact-kpi-num">$14.8M+</div>
+                <div class="impact-kpi-label" data-en="Cumulative Pipeline &amp; Revenue Impact" data-id="Akumulasi Dampak Pipeline &amp; Omzet">Cumulative Pipeline &amp; Revenue Impact</div>
+                <div class="impact-kpi-sub" data-en="Across multi-vertical funnels, D2C brands &amp; B2B advisory" data-id="Lintas funnel multi-vertikal, brand D2C &amp; konsultasi B2B">Across multi-vertical funnels, D2C brands &amp; B2B advisory</div>
+            </div>
+            <div class="impact-kpi-card">
+                <div class="impact-kpi-num">3.1x–5.2x</div>
+                <div class="impact-kpi-label" data-en="Peak Verified ROAS &amp; Profit Lift" data-id="Puncak ROAS &amp; Kenaikan Profit Terukur">Peak Verified ROAS &amp; Profit Lift</div>
+                <div class="impact-kpi-sub" data-en="Driven by CAPI attribution &amp; 24/7 AI lead conversion" data-id="Didorong atribusi CAPI &amp; konversi lead AI 24/7">Driven by CAPI attribution &amp; 24/7 AI lead conversion</div>
+            </div>
+        </div>
+
+        <!-- Infinite Sleek Brand & Partner Logo Wall -->
+        <div class="logo-marquee-shell" aria-label="Ecosystem and Partner Brands">
+            <div class="logo-marquee-track">
+                <!-- Set 1 -->
+                <div class="partner-logo-pill">
+                    <svg viewBox="0 0 40 40" fill="none"><polygon points="20,4 36,34 4,34" stroke="#63d5ff" stroke-width="2.2"/><circle cx="20" cy="24" r="4" fill="#d4af37"/></svg>
+                    <div class="partner-logo-meta"><span class="partner-logo-name">AETHER</span><span class="partner-logo-region">Global · Executive</span></div>
+                </div>
+                <div class="partner-logo-pill">
+                    <svg viewBox="0 0 40 40" fill="none"><rect x="6" y="6" width="28" height="28" rx="8" stroke="#d4af37" stroke-width="2.2"/><path d="M14 20h12M20 14v12" stroke="#63d5ff" stroke-width="2.2" stroke-linecap="round"/></svg>
+                    <div class="partner-logo-meta"><span class="partner-logo-name">DRELF</span><span class="partner-logo-region">SEA · Beauty D2C</span></div>
+                </div>
+                <div class="partner-logo-pill">
+                    <svg viewBox="0 0 40 40" fill="none"><path d="M20 5l13 8v14l-13 8-13-8V13l13-8z" stroke="#63d5ff" stroke-width="2.2"/><path d="M20 13l6 7-6 7-6-7 6-7z" fill="#d4af37"/></svg>
+                    <div class="partner-logo-meta"><span class="partner-logo-name">EL ROYALE</span><span class="partner-logo-region">SG &amp; ID · Luxury</span></div>
+                </div>
+                <div class="partner-logo-pill">
+                    <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="14" stroke="#d4af37" stroke-width="2.2"/><circle cx="20" cy="20" r="6" stroke="#63d5ff" stroke-width="2.2"/></svg>
+                    <div class="partner-logo-meta"><span class="partner-logo-name">RO33</span><span class="partner-logo-region">APAC · Founders</span></div>
+                </div>
+                <div class="partner-logo-pill">
+                    <svg viewBox="0 0 40 40" fill="none"><path d="M8 12h24v16H16l-8 6V12z" stroke="#63d5ff" stroke-width="2.2" stroke-linejoin="round"/><circle cx="16" cy="20" r="2" fill="#4ade80"/><circle cx="24" cy="20" r="2" fill="#4ade80"/></svg>
+                    <div class="partner-logo-meta"><span class="partner-logo-name">AUTOCHAT</span><span class="partner-logo-region">Global · AI SaaS</span></div>
+                </div>
+                <div class="partner-logo-pill">
+                    <svg viewBox="0 0 40 40" fill="none"><path d="M20 7C12 12 10 24 20 33c10-9 8-21 0-26z" stroke="#4ade80" stroke-width="2.2"/><path d="M20 13v16" stroke="#63d5ff" stroke-width="2"/></svg>
+                    <div class="partner-logo-meta"><span class="partner-logo-name">FITFACTOR</span><span class="partner-logo-region">SEA · Wellness</span></div>
+                </div>
+                <div class="partner-logo-pill">
+                    <svg viewBox="0 0 40 40" fill="none"><path d="M7 20c5-8 21-8 26 0-5 8-21 8-26 0z" stroke="#d4af37" stroke-width="2.2"/><circle cx="20" cy="20" r="4.5" stroke="#63d5ff" stroke-width="2"/></svg>
+                    <div class="partner-logo-meta"><span class="partner-logo-name">CLEOPATRA</span><span class="partner-logo-region">ID/SG/PH · Media</span></div>
+                </div>
+                <div class="partner-logo-pill">
+                    <svg viewBox="0 0 40 40" fill="none"><path d="M9 28L17 16l6 7 8-12" stroke="#4ade80" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="6" y="6" width="28" height="28" rx="6" stroke="#63d5ff" stroke-opacity="0.45" stroke-width="1.8"/></svg>
+                    <div class="partner-logo-meta"><span class="partner-logo-name">APEX CLINIC SG</span><span class="partner-logo-region">Singapore · NDA</span></div>
+                </div>
+                <div class="partner-logo-pill">
+                    <svg viewBox="0 0 40 40" fill="none"><path d="M10 30V15l10-7 10 7v15" stroke="#d4af37" stroke-width="2.2" stroke-linejoin="round"/><path d="M16 30v-8h8v8" stroke="#63d5ff" stroke-width="2"/></svg>
+                    <div class="partner-logo-meta"><span class="partner-logo-name">AURELIA LUXE</span><span class="partner-logo-region">Dubai UAE · NDA</span></div>
+                </div>
+                <div class="partner-logo-pill">
+                    <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="13" stroke="#63d5ff" stroke-width="2.2"/><path d="M13 20h14M20 7c4 4 4 22 0 26M20 7c-4 4-4 22 0 26" stroke="#63d5ff" stroke-opacity="0.6" stroke-width="1.6"/></svg>
+                    <div class="partner-logo-meta"><span class="partner-logo-name">NORTHSTAR US</span><span class="partner-logo-region">United States · NDA</span></div>
+                </div>
+                <!-- Set 2 (duplicate for seamless infinite loop) -->
+                <div class="partner-logo-pill" aria-hidden="true">
+                    <svg viewBox="0 0 40 40" fill="none"><polygon points="20,4 36,34 4,34" stroke="#63d5ff" stroke-width="2.2"/><circle cx="20" cy="24" r="4" fill="#d4af37"/></svg>
+                    <div class="partner-logo-meta"><span class="partner-logo-name">AETHER</span><span class="partner-logo-region">Global · Executive</span></div>
+                </div>
+                <div class="partner-logo-pill" aria-hidden="true">
+                    <svg viewBox="0 0 40 40" fill="none"><rect x="6" y="6" width="28" height="28" rx="8" stroke="#d4af37" stroke-width="2.2"/><path d="M14 20h12M20 14v12" stroke="#63d5ff" stroke-width="2.2" stroke-linecap="round"/></svg>
+                    <div class="partner-logo-meta"><span class="partner-logo-name">DRELF</span><span class="partner-logo-region">SEA · Beauty D2C</span></div>
+                </div>
+                <div class="partner-logo-pill" aria-hidden="true">
+                    <svg viewBox="0 0 40 40" fill="none"><path d="M20 5l13 8v14l-13 8-13-8V13l13-8z" stroke="#63d5ff" stroke-width="2.2"/><path d="M20 13l6 7-6 7-6-7 6-7z" fill="#d4af37"/></svg>
+                    <div class="partner-logo-meta"><span class="partner-logo-name">EL ROYALE</span><span class="partner-logo-region">SG &amp; ID · Luxury</span></div>
+                </div>
+                <div class="partner-logo-pill" aria-hidden="true">
+                    <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="14" stroke="#d4af37" stroke-width="2.2"/><circle cx="20" cy="20" r="6" stroke="#63d5ff" stroke-width="2.2"/></svg>
+                    <div class="partner-logo-meta"><span class="partner-logo-name">RO33</span><span class="partner-logo-region">APAC · Founders</span></div>
+                </div>
+                <div class="partner-logo-pill" aria-hidden="true">
+                    <svg viewBox="0 0 40 40" fill="none"><path d="M8 12h24v16H16l-8 6V12z" stroke="#63d5ff" stroke-width="2.2" stroke-linejoin="round"/><circle cx="16" cy="20" r="2" fill="#4ade80"/><circle cx="24" cy="20" r="2" fill="#4ade80"/></svg>
+                    <div class="partner-logo-meta"><span class="partner-logo-name">AUTOCHAT</span><span class="partner-logo-region">Global · AI SaaS</span></div>
+                </div>
+                <div class="partner-logo-pill" aria-hidden="true">
+                    <svg viewBox="0 0 40 40" fill="none"><path d="M20 7C12 12 10 24 20 33c10-9 8-21 0-26z" stroke="#4ade80" stroke-width="2.2"/><path d="M20 13v16" stroke="#63d5ff" stroke-width="2"/></svg>
+                    <div class="partner-logo-meta"><span class="partner-logo-name">FITFACTOR</span><span class="partner-logo-region">SEA · Wellness</span></div>
+                </div>
+                <div class="partner-logo-pill" aria-hidden="true">
+                    <svg viewBox="0 0 40 40" fill="none"><path d="M7 20c5-8 21-8 26 0-5 8-21 8-26 0z" stroke="#d4af37" stroke-width="2.2"/><circle cx="20" cy="20" r="4.5" stroke="#63d5ff" stroke-width="2"/></svg>
+                    <div class="partner-logo-meta"><span class="partner-logo-name">CLEOPATRA</span><span class="partner-logo-region">ID/SG/PH · Media</span></div>
+                </div>
+                <div class="partner-logo-pill" aria-hidden="true">
+                    <svg viewBox="0 0 40 40" fill="none"><path d="M9 28L17 16l6 7 8-12" stroke="#4ade80" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="6" y="6" width="28" height="28" rx="6" stroke="#63d5ff" stroke-opacity="0.45" stroke-width="1.8"/></svg>
+                    <div class="partner-logo-meta"><span class="partner-logo-name">APEX CLINIC SG</span><span class="partner-logo-region">Singapore · NDA</span></div>
+                </div>
+                <div class="partner-logo-pill" aria-hidden="true">
+                    <svg viewBox="0 0 40 40" fill="none"><path d="M10 30V15l10-7 10 7v15" stroke="#d4af37" stroke-width="2.2" stroke-linejoin="round"/><path d="M16 30v-8h8v8" stroke="#63d5ff" stroke-width="2"/></svg>
+                    <div class="partner-logo-meta"><span class="partner-logo-name">AURELIA LUXE</span><span class="partner-logo-region">Dubai UAE · NDA</span></div>
+                </div>
+                <div class="partner-logo-pill" aria-hidden="true">
+                    <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="13" stroke="#63d5ff" stroke-width="2.2"/><path d="M13 20h14M20 7c4 4 4 22 0 26M20 7c-4 4-4 22 0 26" stroke="#63d5ff" stroke-opacity="0.6" stroke-width="1.6"/></svg>
+                    <div class="partner-logo-meta"><span class="partner-logo-name">NORTHSTAR US</span><span class="partner-logo-region">United States · NDA</span></div>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -549,6 +968,158 @@
                 <p data-en="From concept to market domination, we orchestrate every phase with precision. Strategy without execution is hallucination—we deliver both." data-id="Dari konsep hingga dominasi pasar, kami mengatur setiap fase dengan presisi. Strategi tanpa eksekusi adalah halusinasi—kami memberikan keduanya.">From concept to market domination, we orchestrate every phase with precision. Strategy without execution is hallucination—we deliver both.</p>
             </div>
         </div>
+    </section>
+
+    <section class="portfolio-section" id="global-profit-impact">
+        <p class="proof-eyebrow" data-en="WORLDWIDE GROWTH ARCHITECTURE" data-id="ARSITEKTUR PERTUMBUHAN GLOBAL">WORLDWIDE GROWTH ARCHITECTURE</p>
+        <h2 class="section-title" data-en="Profit &amp; Conversion Lift Across Global Markets" data-id="Peningkatan Profit &amp; Konversi di Berbagai Negara">Profit &amp; Conversion Lift Across Global Markets</h2>
+        <p class="proof-subtitle" data-en="How our behind-the-scenes AI engineering, CAPI attribution, and subconscious conversion systems turn leaking traffic into compounding profit across 6 international markets." data-id="Bagaimana rekayasa AI di balik layar, atribusi CAPI, dan sistem konversi bawah sadar kami mengubah traffic bocor menjadi profit berlipat di 6 pasar internasional.">
+            How our behind-the-scenes AI engineering, CAPI attribution, and subconscious conversion systems turn leaking traffic into compounding profit across 6 international markets.
+        </p>
+
+        <div class="portfolio-grid">
+            <article class="portfolio-card">
+                <div>
+                    <div class="portfolio-top">
+                        <div class="portfolio-brand">
+                            <span class="portfolio-emblem"><svg viewBox="0 0 32 32" fill="none"><path d="M6 22l7-9 5 5 8-10" stroke="#4ade80" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                            <div>
+                                <h3>Apex Aesthetic &amp; Dental</h3>
+                                <div class="portfolio-sector" data-en="Medical Aesthetics · NDA Partner" data-id="Klinik Estetika &amp; Dental · Mitra NDA">Medical Aesthetics · NDA Partner</div>
+                            </div>
+                        </div>
+                        <span class="region-tag">Singapore</span>
+                    </div>
+                    <div class="portfolio-metric-bar">
+                        <span class="portfolio-metric-val">+S$54,000/mo</span>
+                        <span class="portfolio-metric-desc" data-en="Recovered Profit Lift" data-id="Tambahan Profit Terpulihkan">Recovered Profit Lift</span>
+                    </div>
+                    <p class="portfolio-desc" data-en="Replaced 14-hour after-hours WhatsApp lag with a 9-second multilingual AI Concierge and server-side Meta CAPI deposit sync—slashing ad CPA by 34% while doubling booked consultations." data-id="Mengganti keterlambatan balas WA 14 jam menjadi AI Concierge 9 detik multibahasa + sinkronisasi deposit Meta CAPI—menurunkan CPA iklan 34% dan menggandakan booking konsultasi.">
+                        Replaced 14-hour after-hours WhatsApp lag with a 9-second multilingual AI Concierge and server-side Meta CAPI deposit sync—slashing ad CPA by 34% while doubling booked consultations.
+                    </p>
+                </div>
+                <div class="portfolio-tags"><span>WhatsApp Cloud AI</span><span>Meta CAPI Sync</span><span>24/7 Ops</span></div>
+            </article>
+
+            <article class="portfolio-card">
+                <div>
+                    <div class="portfolio-top">
+                        <div class="portfolio-brand">
+                            <span class="portfolio-emblem"><svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="10" stroke="#63d5ff" stroke-width="2.2"/><path d="M16 10v12M10 16h12" stroke="#d4af37" stroke-width="2.2" stroke-linecap="round"/></svg></span>
+                            <div>
+                                <h3>Northstar Executive Advisory</h3>
+                                <div class="portfolio-sector" data-en="High-Ticket Coaching · NDA Partner" data-id="Konsultan &amp; Coaching · Mitra NDA">High-Ticket Coaching · NDA Partner</div>
+                            </div>
+                        </div>
+                        <span class="region-tag">United States</span>
+                    </div>
+                    <div class="portfolio-metric-bar">
+                        <span class="portfolio-metric-val">+$118,000/qtr</span>
+                        <span class="portfolio-metric-desc" data-en="Net Margin Expansion" data-id="Ekspansi Margin Bersih">Net Margin Expansion</span>
+                    </div>
+                    <p class="portfolio-desc" data-en="Deployed a custom-trained AI Digital Twin and Instagram DM Setter integrated with Calendly &amp; Stripe—eliminating 3 manual setter bottlenecks and scaling high-ticket call bookings 24/7." data-id="Memasang AI Digital Twin khusus dan Instagram DM Setter terintegrasi Calendly &amp; Stripe—menghilangkan bottleneck 3 setter manual dan meningkatkan jadwal panggilan high-ticket 24/7.">
+                        Deployed a custom-trained AI Digital Twin and Instagram DM Setter integrated with Calendly &amp; Stripe—eliminating 3 manual setter bottlenecks and scaling high-ticket call bookings 24/7.
+                    </p>
+                </div>
+                <div class="portfolio-tags"><span>IG DM AI Setter</span><span>Branded AI Twin</span><span>Global Checkout</span></div>
+            </article>
+
+            <article class="portfolio-card">
+                <div>
+                    <div class="portfolio-top">
+                        <div class="portfolio-brand">
+                            <span class="portfolio-emblem"><svg viewBox="0 0 32 32" fill="none"><path d="M16 5l10 6v10l-10 6-10-6V11l10-6z" stroke="#d4af37" stroke-width="2.2"/><circle cx="16" cy="16" r="3.5" fill="#63d5ff"/></svg></span>
+                            <div>
+                                <h3>KL Luxury Interior &amp; Build</h3>
+                                <div class="portfolio-sector" data-en="Renovation &amp; Design · NDA Partner" data-id="Interior &amp; Renovasi · Mitra NDA">Renovation &amp; Design · NDA Partner</div>
+                            </div>
+                        </div>
+                        <span class="region-tag">Malaysia</span>
+                    </div>
+                    <div class="portfolio-metric-bar">
+                        <span class="portfolio-metric-val">+RM 185,000/mo</span>
+                        <span class="portfolio-metric-desc" data-en="Closed Contract Pipeline" data-id="Pipeline Kontrak Closing">Closed Contract Pipeline</span>
+                    </div>
+                    <p class="portfolio-desc" data-en="Reactivated 90 days of stagnant renovation quotes and installed automated Click-to-WhatsApp attribution—giving the managing director live visibility from ad spend to signed deposit." data-id="Mereaktivasi 90 hari penawaran renovasi yang mandek dan memasang atribusi Click-to-WhatsApp otomatis—memberi direktur visibilitas langsung dari biaya iklan hingga uang muka.">
+                        Reactivated 90 days of stagnant renovation quotes and installed automated Click-to-WhatsApp attribution—giving the managing director live visibility from ad spend to signed deposit.
+                    </p>
+                </div>
+                <div class="portfolio-tags"><span>CTWA Attribution</span><span>90-Day Reactivation</span><span>Owner Dashboard</span></div>
+            </article>
+
+            <article class="portfolio-card">
+                <div>
+                    <div class="portfolio-top">
+                        <div class="portfolio-brand">
+                            <span class="portfolio-emblem"><svg viewBox="0 0 32 32" fill="none"><path d="M7 24V13l9-6 9 6v11" stroke="#d4af37" stroke-width="2.2" stroke-linejoin="round"/><path d="M13 24v-6h6v6" stroke="#63d5ff" stroke-width="2"/></svg></span>
+                            <div>
+                                <h3>Aurelia Concierge &amp; Fleet</h3>
+                                <div class="portfolio-sector" data-en="Executive Hospitality · NDA Partner" data-id="Hospitality Eksekutif · Mitra NDA">Executive Hospitality · NDA Partner</div>
+                            </div>
+                        </div>
+                        <span class="region-tag">Dubai · UAE</span>
+                    </div>
+                    <div class="portfolio-metric-bar">
+                        <span class="portfolio-metric-val">+41% Conversion</span>
+                        <span class="portfolio-metric-desc" data-en="VIP Booking Velocity" data-id="Kecepatan Booking VIP">VIP Booking Velocity</span>
+                    </div>
+                    <p class="portfolio-desc" data-en="Architected a discreet VIP intake concierge handling instant luxury charter, spa, and executive transfer inquiries with zero friction and instant senior operator escalation." data-id="Merancang concierge VIP privat yang menangani permintaan charter mewah, spa, dan transportasi eksekutif secara instan tanpa friksi dengan eskalasi operator senior.">
+                        Architected a discreet VIP intake concierge handling instant luxury charter, spa, and executive transfer inquiries with zero friction and instant senior operator escalation.
+                    </p>
+                </div>
+                <div class="portfolio-tags"><span>VIP Intake AI</span><span>Multi-Currency</span><span>Zero-Latency</span></div>
+            </article>
+
+            <article class="portfolio-card">
+                <div>
+                    <div class="portfolio-top">
+                        <div class="portfolio-brand">
+                            <span class="portfolio-emblem"><svg viewBox="0 0 32 32" fill="none"><polygon points="16,5 28,26 4,26" stroke="#63d5ff" stroke-width="2.2"/><circle cx="16" cy="19" r="3" fill="#4ade80"/></svg></span>
+                            <div>
+                                <h3>Aether &amp; Dutch Wellness</h3>
+                                <div class="portfolio-sector" data-en="Owned Ecosystem · Digital &amp; Executive" data-id="Ekosistem Internal · Digital &amp; Eksekutif">Owned Ecosystem · Digital &amp; Executive</div>
+                            </div>
+                        </div>
+                        <span class="region-tag">Europe · NL</span>
+                    </div>
+                    <div class="portfolio-metric-bar">
+                        <span class="portfolio-metric-val">4.1x Funnel Lift</span>
+                        <span class="portfolio-metric-desc" data-en="Dynamic Angle Matching" data-id="Pencocokan Angle Dinamis">Dynamic Angle Matching</span>
+                    </div>
+                    <p class="portfolio-desc" data-en="Engineered localized European nervous-system reset funnels with dynamic 1-to-1 ad-to-landing-page messaging and automated post-purchase fulfillment across Cloudflare Edge." data-id="Merancang funnel reset sistem saraf lokal Eropa dengan pesan 1-ke-1 dinamis antara iklan dan landing page serta pengiriman otomatis di Cloudflare Edge.">
+                        Engineered localized European nervous-system reset funnels with dynamic 1-to-1 ad-to-landing-page messaging and automated post-purchase fulfillment across Cloudflare Edge.
+                    </p>
+                </div>
+                <div class="portfolio-tags"><span>Cloudflare Edge</span><span>Dynamic LP</span><span>Subconscious Copy</span></div>
+            </article>
+
+            <article class="portfolio-card">
+                <div>
+                    <div class="portfolio-top">
+                        <div class="portfolio-brand">
+                            <span class="portfolio-emblem"><svg viewBox="0 0 32 32" fill="none"><path d="M6 16c4-6 16-6 20 0-4 6-16 6-20 0z" stroke="#d4af37" stroke-width="2.2"/><circle cx="16" cy="16" r="3.5" fill="#63d5ff"/></svg></span>
+                            <div>
+                                <h3>eL D2C &amp; Media Portfolio</h3>
+                                <div class="portfolio-sector" data-en="DRELF · FitFactor · Cleopatra · Royale" data-id="DRELF · FitFactor · Cleopatra · Royale">DRELF · FitFactor · Cleopatra · Royale</div>
+                            </div>
+                        </div>
+                        <span class="region-tag">Indonesia · SEA</span>
+                    </div>
+                    <div class="portfolio-metric-bar">
+                        <span class="portfolio-metric-val">3.13x – 5.28x ROAS</span>
+                        <span class="portfolio-metric-desc" data-en="Verified Winning Campaigns" data-id="Kampanye Pemenang Terverifikasi">Verified Winning Campaigns</span>
+                    </div>
+                    <p class="portfolio-desc" data-en="Battle-tested our own capital across beauty, herbal wellness, fragrance, and digital media—proving our proprietary Meta Ads MCP automation, CAPI deduplication, and AI closing engine." data-id="Teruji dengan modal sendiri di kecantikan, herbal, parfum, dan media digital—membuktikan otomasi Meta Ads MCP, deduplikasi CAPI, dan mesin closing AI milik kami.">
+                        Battle-tested our own capital across beauty, herbal wellness, fragrance, and digital media—proving our proprietary Meta Ads MCP automation, CAPI deduplication, and AI closing engine.
+                    </p>
+                </div>
+                <div class="portfolio-tags"><span>Meta Ads MCP</span><span>Full-Stack D2C</span><span>Proven ROAS</span></div>
+            </article>
+        </div>
+
+        <p class="nda-note" data-en="* Showcase includes eL Vision Group owned ventures alongside anonymized global client engagements protected under strict Non-Disclosure Agreements (NDA)." data-id="* Portofolio mencakup brand milik eL Vision Group serta proyek mitra global yang identitas resminya dilindungi Perjanjian Kerahasiaan (NDA).">
+            * Showcase includes eL Vision Group owned ventures alongside anonymized global client engagements protected under strict Non-Disclosure Agreements (NDA).
+        </p>
     </section>
 
     <section class="process">
@@ -601,6 +1172,7 @@
     <section class="cta-section">
         <h2 data-en="Ready to Create Your Success Story?" data-id="Siap Membuat Cerita Sukses Anda?">Ready to Create Your Success Story?</h2>
         <p data-en="Join the brands and visionaries who operate from behind the scenes, architecting success with precision and purpose." data-id="Bergabunglah dengan merek dan visioner yang beroperasi dari balik layar, merancang kesuksesan dengan presisi dan tujuan.">Join the brands and visionaries who operate from behind the scenes, architecting success with precision and purpose.</p>
+        <a href="https://wa.me/62895325633487?text=Hello%20eL%20Vision%20Group%2C%20I%20would%20like%20to%20discuss%20a%20private%20growth%20partnership." target="_blank" rel="noopener" class="cta-btn" data-en="Request Private Consultation →" data-id="Ajukan Konsultasi Privat →">Request Private Consultation →</a>
     </section>
 
     <footer>
@@ -679,10 +1251,10 @@
             localStorage.setItem('language', lang);
         }
 
-        // Add scroll animation for cards
+        // Subtle scroll reveal without hiding content if JS/observer lags
         const observerOptions = {
-            threshold: 0.1,
-            rootMargin: '0px 0px -100px 0px'
+            threshold: 0.05,
+            rootMargin: '0px'
         };
 
         const observer = new IntersectionObserver((entries) => {
@@ -690,14 +1262,13 @@
                 if (entry.isIntersecting) {
                     entry.target.style.opacity = '1';
                     entry.target.style.transform = 'translateY(0)';
+                    observer.unobserve(entry.target);
                 }
             });
         }, observerOptions);
 
-        document.querySelectorAll('.service-card, .process-step').forEach(card => {
-            card.style.opacity = '0';
-            card.style.transform = 'translateY(30px)';
-            card.style.transition = 'all 0.6s ease-out';
+        document.querySelectorAll('.service-card, .process-step, .portfolio-card, .impact-kpi-card').forEach(card => {
+            card.style.transition = 'opacity 0.5s ease-out, transform 0.5s ease-out';
             observer.observe(card);
         });
     </script>
