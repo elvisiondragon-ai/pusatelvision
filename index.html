@@ -687,6 +687,151 @@
             border-color: rgba(255, 255, 255, 0.5);
         }
 
+        /* Private Qualification Survey Form */
+        .survey-card {
+            max-width: 680px;
+            margin: 0 auto;
+            background: linear-gradient(165deg, rgba(255, 255, 255, 0.06), rgba(3, 16, 40, 0.78));
+            border: 1px solid rgba(99, 213, 255, 0.28);
+            border-radius: 24px;
+            padding: 40px 36px;
+            backdrop-filter: blur(14px);
+            box-shadow: 0 24px 70px rgba(15, 52, 130, 0.35);
+            text-align: left;
+        }
+
+        .survey-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+        }
+
+        .survey-field {
+            margin-bottom: 18px;
+        }
+
+        .survey-field label {
+            display: block;
+            font-size: 0.82rem;
+            letter-spacing: 0.9px;
+            text-transform: uppercase;
+            color: #93c5fd;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .survey-field input,
+        .survey-field select {
+            width: 100%;
+            padding: 14px 16px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            background: rgba(0, 8, 22, 0.75);
+            color: #ffffff;
+            font-size: 0.98rem;
+            font-family: inherit;
+            outline: none;
+            transition: border-color 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .survey-field input::placeholder {
+            color: #6b7280;
+        }
+
+        .survey-field input:focus,
+        .survey-field select:focus {
+            border-color: #63d5ff;
+            box-shadow: 0 0 0 3px rgba(99, 213, 255, 0.18);
+        }
+
+        .survey-submit {
+            width: 100%;
+            margin-top: 8px;
+            padding: 18px 28px;
+            border-radius: 14px;
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            background: linear-gradient(135deg, #1e40af, #3b82f6);
+            color: #ffffff;
+            font-size: 1.08rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 12px 36px rgba(59, 130, 246, 0.38);
+        }
+
+        .survey-submit:hover {
+            transform: translateY(-2px);
+            background: linear-gradient(135deg, #2563eb, #60a5fa);
+            box-shadow: 0 16px 46px rgba(59, 130, 246, 0.55);
+        }
+
+        .survey-submit:disabled {
+            opacity: 0.65;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .survey-note {
+            text-align: center;
+            font-size: 0.82rem;
+            color: #8b9bb4;
+            margin-top: 14px;
+        }
+
+        .survey-error {
+            display: none;
+            margin-top: 14px;
+            padding: 13px 16px;
+            border-radius: 12px;
+            background: rgba(220, 38, 38, 0.16);
+            border: 1px solid rgba(248, 113, 113, 0.45);
+            color: #fca5a5;
+            font-size: 0.9rem;
+        }
+
+        .survey-success {
+            display: none;
+            text-align: center;
+            padding: 24px 12px;
+        }
+
+        .survey-success-badge {
+            display: inline-block;
+            padding: 6px 14px;
+            border-radius: 999px;
+            background: rgba(74, 222, 128, 0.14);
+            border: 1px solid rgba(74, 222, 128, 0.4);
+            color: #4ade80;
+            font-size: 0.78rem;
+            letter-spacing: 1.2px;
+            text-transform: uppercase;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+
+        .survey-success h3 {
+            font-size: 1.65rem;
+            color: #ffffff;
+            margin-bottom: 12px;
+        }
+
+        .survey-success p {
+            font-size: 1.02rem;
+            color: #cbd5e1;
+            line-height: 1.75;
+            margin-bottom: 0;
+        }
+
+        @media (max-width: 640px) {
+            .survey-card {
+                padding: 26px 20px;
+            }
+            .survey-grid {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
+        }
+
         /* Footer */
         footer {
             padding: 40px 20px;
@@ -1169,10 +1314,66 @@
         </div>
     </section>
 
-    <section class="cta-section">
-        <h2 data-en="Ready to Create Your Success Story?" data-id="Siap Membuat Cerita Sukses Anda?">Ready to Create Your Success Story?</h2>
-        <p data-en="Join the brands and visionaries who operate from behind the scenes, architecting success with precision and purpose." data-id="Bergabunglah dengan merek dan visioner yang beroperasi dari balik layar, merancang kesuksesan dengan presisi dan tujuan.">Join the brands and visionaries who operate from behind the scenes, architecting success with precision and purpose.</p>
-        <a href="https://wa.me/62895325633487?text=Hello%20eL%20Vision%20Group%2C%20I%20would%20like%20to%20discuss%20a%20private%20growth%20partnership." target="_blank" rel="noopener" class="cta-btn" data-en="Request Private Consultation →" data-id="Ajukan Konsultasi Privat →">Request Private Consultation →</a>
+    <section class="cta-section" id="request-survey">
+        <p class="proof-eyebrow" data-en="PRIVATE QUALIFICATION" data-id="KUALIFIKASI PRIVAT">PRIVATE QUALIFICATION</p>
+        <h2 data-en="Request Private Partnership" data-id="Ajukan Kerja Sama Privat">Request Private Partnership</h2>
+        <p data-en="We work selectively with established brands and visionaries. Complete the brief survey below—our internal team will review and reach out directly if your business qualifies." data-id="Kami bekerja secara selektif dengan brand dan pemilik bisnis terpilih. Lengkapi survei singkat di bawah—tim internal kami akan meninjau dan menghubungi Anda secara langsung apabila memenuhi kriteria kelayakan.">
+            We work selectively with established brands and visionaries. Complete the brief survey below—our internal team will review and reach out directly if your business qualifies.
+        </p>
+
+        <div class="survey-card">
+            <form id="elvisionSurveyForm">
+                <div class="survey-grid">
+                    <div class="survey-field">
+                        <label for="svName" data-en="Full Name *" data-id="Nama Lengkap *">Full Name *</label>
+                        <input type="text" id="svName" required placeholder="e.g. Daniel Tan / Founder" data-ph-en="e.g. Daniel Tan / Founder" data-ph-id="Contoh: Budi Santoso / Owner">
+                    </div>
+                    <div class="survey-field">
+                        <label for="svWa" data-en="WhatsApp Number *" data-id="Nomor WhatsApp *">WhatsApp Number *</label>
+                        <input type="tel" id="svWa" required placeholder="e.g. +65 9123 4567 / +62 812..." data-ph-en="e.g. +65 9123 4567 / +62 812..." data-ph-id="Contoh: 0812xxxxxxxx / +65...">
+                    </div>
+                </div>
+
+                <div class="survey-field">
+                    <label for="svBusiness" data-en="What Is Your Business / Industry? *" data-id="Bisnis Anda Bergerak di Bidang Apa? *">What Is Your Business / Industry? *</label>
+                    <input type="text" id="svBusiness" required placeholder="e.g. Aesthetic Clinic, D2C Skincare Brand, Interior Firm..." data-ph-en="e.g. Aesthetic Clinic, D2C Skincare Brand, Interior Firm..." data-ph-id="Contoh: Klinik Kecantikan, Brand Skincare, Properti / Interior...">
+                </div>
+
+                <div class="survey-grid">
+                    <div class="survey-field">
+                        <label for="svWebsite" data-en="Website or Official Instagram *" data-id="Website atau Instagram Resmi *">Website or Official Instagram *</label>
+                        <input type="text" id="svWebsite" required placeholder="e.g. https://yourbrand.com or @brand" data-ph-en="e.g. https://yourbrand.com or @brand" data-ph-id="Contoh: https://brandanda.com atau @brand">
+                    </div>
+                    <div class="survey-field">
+                        <label for="svRevenue" data-en="Monthly Revenue *" data-id="Berapa Omset per Bulan? *">Monthly Revenue *</label>
+                        <select id="svRevenue" required>
+                            <option value="" disabled selected data-en="Select monthly revenue..." data-id="Pilih kisaran omset bulanan...">Select monthly revenue...</option>
+                            <option value="< $10,000 / < Rp 150 Jt">&lt; $10,000 / &lt; Rp 150 Juta</option>
+                            <option value="$10,000 - $30,000 / Rp 150 Jt - 500 Jt">$10,000 – $30,000 / Rp 150 Jt – 500 Jt</option>
+                            <option value="$30,000 - $150,000 / Rp 500 Jt - 2,5 M">$30,000 – $150,000 / Rp 500 Jt – 2,5 M</option>
+                            <option value="$150,000 - $500,000 / Rp 2,5 M - 8 M">$150,000 – $500,000 / Rp 2,5 M – 8 M</option>
+                            <option value="$500,000+ / > Rp 8 M">$500,000+ / &gt; Rp 8 Miliar</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button type="submit" id="svSubmitBtn" class="survey-submit" data-en="Submit Qualification Request →" data-id="Kirim Pengajuan Kualifikasi →">
+                    Submit Qualification Request →
+                </button>
+                <p class="survey-note" data-en="Strictly confidential. Submissions are reviewed internally." data-id="Dijamin rahasia. Setiap pengajuan ditinjau langsung oleh tim internal kami.">
+                    Strictly confidential. Submissions are reviewed internally.
+                </p>
+                <div class="survey-error" id="svError"></div>
+            </form>
+
+            <div class="survey-success" id="svSuccess">
+                <span class="survey-success-badge" id="svRefBadge">RECEIVED</span>
+                <h3 data-en="Thank You — Request Received" data-id="Terima Kasih — Pengajuan Diterima">Thank You — Request Received</h3>
+                <p data-en="We have received your business details. Our internal team reviews every submission selectively, and you will be contacted directly via WhatsApp if your business qualifies." data-id="Terima kasih, data bisnis Anda telah kami terima. Tim kami meninjau setiap pengajuan secara selektif, dan Anda akan dihubungi langsung melalui WhatsApp apabila bisnis Anda dinilai layak.">
+                    We have received your business details. Our internal team reviews every submission selectively, and you will be contacted directly via WhatsApp if your business qualifies.
+                </p>
+            </div>
+        </div>
     </section>
 
     <footer>
@@ -1246,9 +1447,61 @@
                     element.textContent = element.getAttribute('data-id');
                 }
             });
-            
+
+            // Update input placeholders
+            document.querySelectorAll('[data-ph-en]').forEach(el => {
+                el.placeholder = lang === 'en' ? el.getAttribute('data-ph-en') : el.getAttribute('data-ph-id');
+            });
+
             // Save language preference
             localStorage.setItem('language', lang);
+        }
+
+        // Private Qualification Survey submission -> Supabase Edge Function -> Renata WA to 2 Admins
+        const ELVISION_SURVEY_API = 'https://nlrgdhpmsittuwiiindq.supabase.co/functions/v1/elvision-request-survey';
+        const surveyForm = document.getElementById('elvisionSurveyForm');
+        const svSubmitBtn = document.getElementById('svSubmitBtn');
+        const svError = document.getElementById('svError');
+        const svSuccess = document.getElementById('svSuccess');
+        const svRefBadge = document.getElementById('svRefBadge');
+
+        if (surveyForm) {
+            surveyForm.addEventListener('submit', async (e) => {
+                e.preventDefault();
+                const lang = localStorage.getItem('language') || 'en';
+                svError.style.display = 'none';
+                svSubmitBtn.disabled = true;
+                svSubmitBtn.textContent = lang === 'id' ? 'Mengirim Pengajuan...' : 'Submitting Request...';
+
+                try {
+                    const res = await fetch(ELVISION_SURVEY_API, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({
+                            full_name: document.getElementById('svName').value.trim(),
+                            whatsapp: document.getElementById('svWa').value.trim(),
+                            business_type: document.getElementById('svBusiness').value.trim(),
+                            website_url: document.getElementById('svWebsite').value.trim(),
+                            monthly_revenue: document.getElementById('svRevenue').value,
+                            lang
+                        })
+                    });
+
+                    const data = await res.json();
+                    if (!res.ok || !data.success) {
+                        throw new Error(data.error || (lang === 'id' ? 'Gagal mengirim pengajuan. Silakan coba lagi.' : 'Submission failed. Please try again.'));
+                    }
+
+                    svRefBadge.textContent = data.ref_code ? `REF #${data.ref_code}` : 'RECEIVED';
+                    surveyForm.style.display = 'none';
+                    svSuccess.style.display = 'block';
+                } catch (err) {
+                    svError.textContent = err.message || 'Network error. Please try again.';
+                    svError.style.display = 'block';
+                    svSubmitBtn.disabled = false;
+                    svSubmitBtn.textContent = lang === 'id' ? 'Kirim Pengajuan Kualifikasi →' : 'Submit Qualification Request →';
+                }
+            });
         }
 
         // Subtle scroll reveal without hiding content if JS/observer lags
